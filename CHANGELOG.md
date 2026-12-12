@@ -1,7 +1,7 @@
 ## {{ UNRELEASED_VERSION }} - [{{ UNRELEASED_DATE }}]({{ UNRELEASED_LINK }})
 
-* Updated to [@lando/redis@1.3.0](https://github.com/lando/redis/releases/tag/v1.3.0)
-* Updated to [@lando/php@1.12.0](https://github.com/lando/php/releases/tag/v1.12.0) to enable mod_headers/mod_expires by default and fix xdebug log ownership
+* Updated to [@lando/redis@1.3.0](https://github.com/lando/redis/releases/tag/v1.3.0) to support Redis 7.2, 7.4 and 8.x and change the default for `cache: redis` from 5 to 7.4
+* Updated to [@lando/php@1.12.0](https://github.com/lando/php/releases/tag/v1.12.0) to enable `mod_headers` and `mod_expires` by default on Apache and fix Xdebug log permissions after root builds
 * Fixed MySQL 8.2+ startup failure by replacing removed `expire_logs_days` with `binlog_expire_logs_seconds` [#114](https://github.com/lando/laravel/issues/114)
 * Fixed `mysql:8` startup failure by using the MySQL 8 config instead of the 5.7 config
 
