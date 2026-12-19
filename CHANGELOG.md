@@ -1,5 +1,7 @@
 ## {{ UNRELEASED_VERSION }} - [{{ UNRELEASED_DATE }}]({{ UNRELEASED_LINK }})
 
+* Updated to [@lando/php@1.13.1](https://github.com/lando/php/releases/tag/v1.13.1) to fix MariaDB 11 client `ERROR 2026` TLS errors when tools pass `--defaults-file`
+
 ## v1.12.5 - [December 19, 2026](https://github.com/lando/laravel/releases/tag/v1.12.5)
 
 * Updated to [@lando/redis@1.4.0](https://github.com/lando/redis/releases/tag/v1.4.0) to support Redis 8.4 and 8.6
