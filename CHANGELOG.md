@@ -1,5 +1,7 @@
 ## {{ UNRELEASED_VERSION }} - [{{ UNRELEASED_DATE }}]({{ UNRELEASED_LINK }})
 
+* Updated to [@lando/redis@1.4.0](https://github.com/lando/redis/releases/tag/v1.4.0) to support Redis 8.4 and 8.6
+
 ## v1.12.4 - [December 12, 2026](https://github.com/lando/laravel/releases/tag/v1.12.4)
 
 * Updated to [@lando/redis@1.3.0](https://github.com/lando/redis/releases/tag/v1.3.0) to support Redis 7.2, 7.4 and 8.x and change the default for `cache: redis` from 5 to 7.4
